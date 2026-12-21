@@ -1,6 +1,6 @@
-# پنل PbP
+# پنل Panel
 
-![پنل PbP](images/panel-overview.jpg)
+![پنل Panel](images/panel-overview.jpg)
 
 ## معرفی
 
@@ -9,7 +9,7 @@
 - با **Cloudflare Workers**
 - با **Cloudflare Pages**
 
-🌟 اگه **پنل PbP** براتون مفید بوده، با حمایتتون بهم دلگرمی می‌دید 🌟
+🌟 اگه **پنل Panel** براتون مفید بوده، با حمایتتون بهم دلگرمی می‌دید 🌟
 
 ```title="USDT (BEP20)"
 0xbdf15d41C56f861f25b2b11C835bd45dfD5b792F
@@ -73,4 +73,4 @@
 
 ## تعداد ستاره‌ها به مرور زمان
 
-[![تعداد ستاره‌ها به مرور زمان](https://starchart.cc/bia-pain-bache/PbP-Worker-Panel.svg?variant=adaptive)](https://starchart.cc/bia-pain-bache/PbP-Worker-Panel)
+[![تعداد ستاره‌ها به مرور زمان](https://starchart.cc/bia-pain-bache/Panel.svg?variant=adaptive)](https://starchart.cc/bia-pain-bache/Panel)

@@ -2,13 +2,13 @@
 
 برای ساده‌تر کردن فرآیند راه‌اندازی و جلوگیری از اشتباهات کاربرها، پروژه [BPB Wizard](https://github.com/bia-pain-bache/BPB-Wizard) راه‌اندازی شده. این ابزار از هر دو روش Workers و Pages پشتیبانی می‌کنه و استفاده ازش خیلی توصیه می‌شه.
 
-![ویزارد PbP](../images/wizard.jpg)
+![ویزارد Panel](../images/wizard.jpg)
 
 ## ۱. حساب Cloudflare
 
 برای استفاده از این روش، فقط به یه حساب Cloudflare نیاز دارید. می‌تونید [از اینجا ثبت‌نام کنید](https://dash.cloudflare.com/sign-up/). بعدش یادتون نره ایمیلتون رو چک کنید تا حساب رو تأیید کنید.
 
-## ۲. نصب پنل PbP
+## ۲. نصب پنل Panel
 
 !!! warning
     اگه به VPN وصل هستید، قطعش کنید.
@@ -19,7 +19,7 @@
 
 ### Android (Termux) و Linux
 
-کاربرای اندروید که Termux رو روی گوشیشون نصب کردن، می‌تونن با کپی کردن کد زیر توی Termux پنل PbP رو نصب کنن:
+کاربرای اندروید که Termux رو روی گوشیشون نصب کردن، می‌تونن با کپی کردن کد زیر توی Termux پنل Panel رو نصب کنن:
 
 ```bash title="Termux - Linux"
 bash <(curl -fsSL https://raw.githubusercontent.com/bia-pain-bache/BPB-Wizard/main/install.sh)

@@ -1,7 +1,7 @@
-site_name: PbP Panel
+site_name: Panel
 site_url: https://bia-pain-bache.github.io
 repo_url: https://github.com/bia-pain-bache/BPB-Worker-Panel
-copyright: Copyright &copy; PbP
+copyright: Copyright &copy; Panel
 
 use_directory_urls: true
 site_dir: ../../site/fa
@@ -65,7 +65,7 @@ extra:
   alternate:
     - name: English
       lang: en
-      link: /PbP-Worker-Panel/
+      link: /Panel/
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/bia-pain-bache/BPB-Worker-Panel

@@ -226,7 +226,7 @@ function generateSubUrl(path, app, tag, singboxType) {
     app && url.searchParams.append('app', app);
 
     if (tag) {
-        url.hash = `💦 PbP ${tag}`;
+        url.hash = `💦 Panel ${tag}`;
     }
 
     return singboxType
@@ -270,7 +270,7 @@ function exportSettings() {
     const form = validateSettings();
     const data = JSON.stringify(form, null, 4);
     const encodedData = btoa(data);
-    downloadJSON(encodedData, `PbP-settings.dat`);
+    downloadJSON(encodedData, `Panel-settings.dat`);
 }
 
 function importSettings() {
@@ -1380,7 +1380,7 @@ function renderUdpNoiseBlock(xrayUdpNoises) {
 (function initI18n() {
     const translations = {
         fa: {
-            panelTitle: 'پنل PbP',
+            panelTitle: 'پنل Panel',
             quickSettings: 'تنظیمات سریع',
             settings: 'تنظیمات',
             common: 'عمومی',
@@ -1399,7 +1399,7 @@ function renderUdpNoiseBlock(xrayUdpNoises) {
             apply: 'اعمال',
         },
         en: {
-            panelTitle: 'PbP Panel',
+            panelTitle: 'Panel',
             quickSettings: 'Quick Settings',
             settings: 'Settings',
             common: 'Common',

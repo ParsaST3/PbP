@@ -1,6 +1,6 @@
 # :material-new-box:{ .md .middle } Workers manual installation
 
-It is highly recommended to use [Wizard installation](./wizard.md) to avoid Cloudflare 1101 error, user errors and also save time to setup panel.
+It is highly recommended to use [Wizard installation](./wizard.md), save time to setup panel.
 
 ## Installation
 
@@ -15,9 +15,6 @@ First, download the Worker code from [from here](https://github.com/bia-pain-bac
 In your Cloudflare account, navigate to the `Developer Platform` tab and click `Create application`, from `Workers` tab find `Start with Hello World!` and `Get started`.
 
 Enter a desired name, which will form your panel’s domain and `Deploy`.
-
-!!! danger
-    Choose a name that does not include the word `pbp`, as this may trigger Cloudflare’s detection and result in a `1101` error.
 
 Then click `Edit code` here. In the left sidebar, delete the `worker.js` file and upload the new one. If it gives an error, delete the `package-lock.json` file too. Since the code has become large, copying and pasting on mobile is difficult — refer to the image below and upload it properly. On mobile, open the side menu, long-press the Explorer, and click `Upload...`.
 
@@ -79,7 +76,7 @@ You can check available Proxy IPs by clicking the icon beside `Proxy IPs / Domai
 !!! info
     To use multiple Proxy IPs, enter them comma-separated.
     ```title="Example"
-    151.213.181.145, 5.163.51.41, pbp.yousef.isegaro.com
+    151.213.181.145, 5.163.51.41, example.com.isegaro.com
     ```
 
 Enter the IPs in the `Value` field and click `Deploy`.
@@ -119,17 +116,17 @@ Go to your Cloudflare dashboard, open your Worker from `Compute (Workers)` > `Wo
 
 Enter a domain (you must own and have activated it on the same account).
   
-Suppose your domain is `pbp.com`. You can enter the main domain or a subdomain, like `xyz.pbp.com`, then click `Add domain`.
+Suppose your domain is `example.com`. You can enter the main domain or a subdomain, like `xyz.example.com`, then click `Add domain`.
 
 Cloudflare will connect the Worker to your domain (this might take a while — they say up to 24 hours).
 
 Then click `Add +` again, but this time select `Route`. Choose your domain from the `Zone` section, and in the `Route` section, enter it like this:
 
 ```title="Route"
-*pbp.com/*
+*example.com/*
 ```
 
-You can then access your panel via `https://xyz.pbp.com/panel` and retrieve new subscriptions.
+You can then access your panel via `https://xyz.example.com/panel` and retrieve new subscriptions.
 
 !!! tip
     - If you connect a domain to the Worker, your traffic becomes probably unlimited.

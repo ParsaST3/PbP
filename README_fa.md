@@ -1,7 +1,7 @@
-<h1 align="center">پنل PbP</h1>
+<h1 align="center">پنل Panel</h1>
 
-![PbP1](PbP1.png)
-![PbP2](PbP2.png) 
+![Panel1](Panel1.png)
+![Panel2](Panel2.png) 
 ## معرفی
 
 این پروژه یک پنل کاربری برای دسترسی به کانفیگ‌های رایگان، امن و خصوصی **VLESS**، **Trojan** و **Warp** و همچنین یک سرور **DoH** خصوصی ارائه می‌دهد. حتی زمانی که دامنه‌ها یا سرویس‌های Warp توسط ISP مسدود شوند، اتصال را تضمین می‌کند و دو روش دیپلوی ارائه می‌دهد:
@@ -30,10 +30,10 @@
 
 ## شروع کار
 
-- [روش‌های نصب](https://bia-pain-bache.github.io/PbP-Worker-Panel/installation/wizard/)
-- [پیکربندی](https://bia-pain-bache.github.io/PbP-Worker-Panel/configuration/)
-- [نحوه استفاده](https://bia-pain-bache.github.io/PbP-Worker-Panel/usage/)
-- [سوالات متداول](https://bia-pain-bache.github.io/PbP-Worker-Panel/faq/)
+- [روش‌های نصب](https://bia-pain-bache.github.io/Panel/installation/wizard/)
+- [پیکربندی](https://bia-pain-bache.github.io/Panel/configuration/)
+- [نحوه استفاده](https://bia-pain-bache.github.io/Panel/usage/)
+- [سوالات متداول](https://bia-pain-bache.github.io/Panel/faq/)
 
 ## کلاینت‌های پشتیبانی‌شده
 

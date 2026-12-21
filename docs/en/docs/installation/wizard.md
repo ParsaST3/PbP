@@ -8,7 +8,7 @@ To simplify the setup process and prevent user mistakes during creation, the [BP
 
 To use this method, all you need is a Cloudflare account. You can [sign up here](https://dash.cloudflare.com/sign-up/), and don’t forget to check your email afterward to verify your account.
 
-## 2. Install PbP Panel
+## 2. Install Panel
 
 !!! warning
     If you're connected to a VPN, disconnect it.
@@ -19,7 +19,7 @@ Based on your operating system, [download the ZIP file](https://github.com/bia-p
 
 ### Android
 
-Android users who have Termux installed on their phone can install the PbP Panel by just copying this code into Termux:
+Android users who have Termux installed on their phone can install the Panel by just copying this code into Termux:
 
 ```bash title="Termux - Linux"
 bash <(curl -fsSL https://raw.githubusercontent.com/bia-pain-bache/BPB-Wizard/main/install.sh)

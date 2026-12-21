@@ -1,4 +1,4 @@
-# PbP Panel
+# Panel
 
 ![Pages Application](images/panel-overview.jpg)
 
@@ -9,7 +9,7 @@ This project is aimed to provide a user panel to access FREE, SECURE and PRIVATE
 - **Workers** deployment
 - **Pages** deployment
 
-🌟 If you found **PbP Panel** valuable, Your donations make all the difference 🌟
+🌟 If you found **Panel** valuable, Your donations make all the difference 🌟
 
 ```title="USDT (BEP20)"
 0xbdf15d41C56f861f25b2b11C835bd45dfD5b792F
@@ -73,4 +73,4 @@ This project is aimed to provide a user panel to access FREE, SECURE and PRIVATE
 
 ## Stargazers Over Time
 
-[![Stargazers Over Time](https://starchart.cc/bia-pain-bache/PbP-Worker-Panel.svg?variant=adaptive)](https://starchart.cc/bia-pain-bache/PbP-Worker-Panel)
+[![Stargazers Over Time](https://starchart.cc/bia-pain-bache/Panel.svg?variant=adaptive)](https://starchart.cc/bia-pain-bache/Panel)

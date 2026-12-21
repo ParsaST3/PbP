@@ -1,5 +1,5 @@
 name: Bug Report | گزارش مشکل
-description: Report a bug encountered while using PbP Panel
+description: Report a bug encountered while using Panel
 body:
     - type: markdown
       attributes:

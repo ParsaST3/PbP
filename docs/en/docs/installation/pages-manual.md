@@ -1,6 +1,6 @@
 # :material-new-box:{ .md .middle } Pages manual installation (Direct Upload)
 
-It is highly recommended to use [Wizard installation](./wizard.md) to avoid Cloudflare 1101 error, user errors and also save time to setup panel.
+It is highly recommended to use [Wizard installation](./wizard.md), save time to setup panel.
 
 ## Steps
 
@@ -15,9 +15,6 @@ Download the Worker zip file [from here](https://github.com/bia-pain-bache/BPB-W
 In your Cloudflare account, navigate to the `Developer Platform` section, click `Create application`, select `Pages` tab and then `Use direct upload` > `Get started`.
 
 Enter a `Project Name`, which will form your panel’s domain.
-
-!!! danger
-    Choose a name that does not include the word `pbp`, as this may trigger Cloudflare’s detection and result in a `1101` error.
 
 Click `Create Project` and then Upload the downloaded zip file by clicking `Select from computer`, selecting `Upload zip`.
 
@@ -81,7 +78,7 @@ You can check available Proxy IPs by clicking the icon beside `Proxy IPs / Domai
 !!! info
     To use multiple Proxy IPs, fill them comma-separated.
     ```title="Example"
-    151.213.181.145, 5.163.51.41, pbp.yousef.isegaro.com
+    151.213.181.145, 5.163.51.41, example.com.isegaro.com
     ```
 
 Enter the IPs in the `Value` field and click `Save`. Click `Create deployment` at the top of the page and upload the zip file again. The changes will take effect.
@@ -117,9 +114,9 @@ The default subscription link path uses the same UUID as VLESS. For increased pr
 
 ### Adding Custom Domain
 
-In your Cloudflare dashboard, navigate to `Compute (Workers)` > `Workers & Pages` and select your panel. In the `Custom domains` tab, click `Set up a custom domain`. Enter a domain (you must own and have activated it on the same account). For example, if you own `pbp.com`, you can use the domain itself or a subdomain like `xyz.pbp.com`. Click `Continue` and then `Activate domain`.
+In your Cloudflare dashboard, navigate to `Compute (Workers)` > `Workers & Pages` and select your panel. In the `Custom domains` tab, click `Set up a custom domain`. Enter a domain (you must own and have activated it on the same account). For example, if you own `example.com`, you can use the domain itself or a subdomain like `xyz.example.com`. Click `Continue` and then `Activate domain`.
 
-In your domain zone, add a CNAME DNS Record for `xyz.pbp.com` pointing to your Pages domain. Cloudflare will connect the Pages to your domain after a short period. You can then access your panel via `https://xyz.pbp.com/panel` and retrieve new subscriptions.
+In your domain zone, add a CNAME DNS Record for `xyz.example.com` pointing to your Pages domain. Cloudflare will connect the Pages to your domain after a short period. You can then access your panel via `https://xyz.example.com/panel` and retrieve new subscriptions.
 
 ## Updating the Panel
 

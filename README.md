@@ -1,9 +1,9 @@
-<h1 align="center">PbP Panel</h1>
+<h1 align="center">Panel</h1>
 
 ### 馃審 Readme in [Farsi](README_fa.md)
 
-![PbP1](PbP1.png)
-![PbP2](PbP2.png)
+![Panel1](Panel1.png)
+![Panel2](Panel2.png)
 
 ## Introduction
 
@@ -12,7 +12,7 @@ This project is aimed to provide a user panel to access FREE, SECURE and PRIVATE
 - **Workers** deployment
 - **Pages** deployment
 
-馃専 If you found **PbP Panel** valuable, Your donations make all the difference 馃専
+馃専 If you found **Panel** valuable, Your donations make all the difference 馃専
 
 ###  Tron (TRX)
 
@@ -41,10 +41,10 @@ TQsuidj7AB3bKonbas3tpePu3gNzxhCmva
 
 ## Getting started
 
-- [Installation methods](https://bia-pain-bache.github.io/PbP-Worker-Panel/installation/wizard/)
-- [Configuration](https://bia-pain-bache.github.io/PbP-Worker-Panel/configuration/)
-- [How to use](https://bia-pain-bache.github.io/PbP-Worker-Panel/usage/)
-- [FAQ](https://bia-pain-bache.github.io/PbP-Worker-Panel/faq/)
+- [Installation methods](https://bia-pain-bache.github.io/Panel/installation/wizard/)
+- [Configuration](https://bia-pain-bache.github.io/Panel/configuration/)
+- [How to use](https://bia-pain-bache.github.io/Panel/usage/)
+- [FAQ](https://bia-pain-bache.github.io/Panel/faq/)
 
 ## Supported Clients
 
