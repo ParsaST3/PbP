@@ -925,3 +925,11 @@ summary h3 {
     font-size: 12px;
     padding: 8px 10px;
 }
+
+
+.panel-icon{width:1em;height:1em;vertical-align:-0.1em;fill:currentColor;display:inline-block;pointer-events:none;}
+.panel-icon.lg{font-size:1.5em;}
+.panel-icon.sm{font-size:0.85em;}
+
+.panel-spin{animation:panel-spin 2s linear infinite;}
+@keyframes panel-spin{to{transform:rotate(360deg)}}

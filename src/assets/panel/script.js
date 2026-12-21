@@ -171,8 +171,8 @@ async function getIpDetails(ip) {
 }
 
 async function fetchIPInfo() {
-    const refreshIcon = document.getElementById("refresh-geo-location").querySelector('i');
-    refreshIcon.classList.add('fa-spin');
+    const refreshIcon = document.getElementById("refresh-geo-location").querySelector('svg');
+    refreshIcon.classList.add('panel-spin');
     const updateUI = (ip = '-', country = '-', countryCode = '-', city = '-', isp = '-', cfIP) => {
         const flag = countryCode !== '-' ? String.fromCodePoint(...[...countryCode].map(c => 0x1F1E6 + c.charCodeAt(0) - 65)) : '';
         const updateContent = (id, content) => document.getElementById(id).textContent = content;
@@ -193,7 +193,7 @@ async function fetchIPInfo() {
         const { ip } = await response.json();
         const { country, countryCode, city, isp } = await getIpDetails(ip);
         updateUI(ip, country, countryCode, city, isp);
-        refreshIcon.classList.remove('fa-spin');
+        refreshIcon.classList.remove('panel-spin');
     } catch (error) {
         console.error("Fetching IP error:", error.message || error)
     }
@@ -209,7 +209,7 @@ async function fetchIPInfo() {
         const ip = await response.text();
         const { country, countryCode, city, isp } = await getIpDetails(ip);
         updateUI(ip, country, countryCode, city, isp, true);
-        refreshIcon.classList.remove('fa-spin');
+        refreshIcon.classList.remove('panel-spin');
     } catch (error) {
         console.error("Fetching IP error:", error.message || error)
     }
@@ -329,14 +329,14 @@ async function updateWarpConfigs() {
     if (!confirmReset) return;
     const refreshBtn = document.getElementById('warp-update');
     document.body.style.cursor = 'wait';
-    refreshBtn.classList.add('fa-spin');
+    refreshBtn.classList.add('panel-spin');
 
     try {
         const response = await fetch('/panel/update-warp', { method: 'POST', credentials: 'include' });
         const { success, status, message } = await response.json();
 
         document.body.style.cursor = 'default';
-        refreshBtn.classList.remove('fa-spin');
+        refreshBtn.classList.remove('panel-spin');
 
         if (!success) {
             alert(
@@ -435,7 +435,7 @@ function resetSettings() {
     if (!confirmReset) return;
 
     const resetBtn = document.getElementById("refresh-btn");
-    resetBtn.classList.add('fa-spin');
+    resetBtn.classList.add('panel-spin');
     const body = { resetSettings: true };
     document.body.style.cursor = 'wait';
 
@@ -448,7 +448,7 @@ function resetSettings() {
         .then(response => response.json())
         .then(({ success, status, message, body }) => {
             document.body.style.cursor = 'default';
-            resetBtn.classList.remove('fa-spin');
+            resetBtn.classList.remove('panel-spin');
 
             if (!success) {
                 throw new Error(`status ${status} - ${message}`);
