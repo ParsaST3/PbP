@@ -41,10 +41,10 @@ TQsuidj7AB3bKonbas3tpePu3gNzxhCmva
 
 ## Getting started
 
-- [Installation methods](https://bia-pain-bache.github.io/Panel/installation/wizard/)
-- [Configuration](https://bia-pain-bache.github.io/Panel/configuration/)
-- [How to use](https://bia-pain-bache.github.io/Panel/usage/)
-- [FAQ](https://bia-pain-bache.github.io/Panel/faq/)
+- [Installation methods](https://bia-pain-bache.github.io/BPB-Worker-Panel/wizard/)
+- [Configuration](https://bia-pain-bache.github.io/BPB-Worker-Panel/configuration/)
+- [How to use](https://bia-pain-bache.github.io/BPB-Worker-Panel/usage/)
+- [FAQ](https://bia-pain-bache.github.io/BPB-Worker-Panel/faq/)
 
 ## Supported Clients
 

@@ -30,10 +30,10 @@
 
 ## شروع کار
 
-- [روش‌های نصب](https://bia-pain-bache.github.io/Panel/installation/wizard/)
-- [پیکربندی](https://bia-pain-bache.github.io/Panel/configuration/)
-- [نحوه استفاده](https://bia-pain-bache.github.io/Panel/usage/)
-- [سوالات متداول](https://bia-pain-bache.github.io/Panel/faq/)
+- [روش‌های نصب](https://bia-pain-bache.github.io/BPB-Worker-Panel/fa/wizard/)
+- [پیکربندی](https://bia-pain-bache.github.io/BPB-Worker-Panel/fa/configuration/)
+- [نحوه استفاده](https://bia-pain-bache.github.io/BPB-Worker-Panel/fa/usage/)
+- [سوالات متداول](https://bia-pain-bache.github.io/BPB-Worker-Panel/fa/faq/)
 
 ## کلاینت‌های پشتیبانی‌شده
 

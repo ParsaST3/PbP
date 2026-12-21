@@ -65,7 +65,7 @@ extra:
   alternate:
     - name: فارسی
       lang: fa
-      link: /Panel/fa/
+      link: /BPB-Worker-Panel/fa/
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/bia-pain-bache/BPB-Worker-Panel

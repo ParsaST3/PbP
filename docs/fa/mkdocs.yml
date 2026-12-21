@@ -65,7 +65,7 @@ extra:
   alternate:
     - name: English
       lang: en
-      link: /Panel/
+      link: /BPB-Worker-Panel/
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/bia-pain-bache/BPB-Worker-Panel
